@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
-      "server": "5641sdds.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
+      "server": "quick.634570.xyz",
+      "server_port": 34567,
+      "password": "alvin9999.com",
       "tls": {
         "enabled": true,
-        "server_name": "images.ctfassets.net",
-        "insecure": true
+        "server_name": "quick.634570.xyz",
+        "insecure": false
       }
     },
     {
