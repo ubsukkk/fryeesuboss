@@ -4,22 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "cloudflare.19931110.xyz",
+      "type": "trojan",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
+      "server": "12.217.32.106",
       "server_port": 443,
-      "uuid": "92bc7ca2-cc42-4894-aea9-a0c3907b2dd6",
+      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
       "tls": {
         "enabled": true,
-        "server_name": "audit-opt-roommate-trademarks.trycloudflare.com",
+        "server_name": "a7x2a06a22.boredgamings.xyz",
         "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl-92bc7ca2",
-        "headers": {
-          "Host": "audit-opt-roommate-trademarks.trycloudflare.com"
-        }
       }
     },
     {
@@ -27,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇺🇸 美国 (United States) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇺🇸 美国 (United States) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
