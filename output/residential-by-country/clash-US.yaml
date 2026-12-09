@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇶 IQ 01 - xiaohe
-  server: 81.90.25.216
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  server: 186.244.245.117
   port: 443
   udp: true
   type: vless
-  uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  uuid: 996e64f3-33f4-4cf1-8c0b-34221c2660a2
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY
-    short-id: 072e288e84e5dd58
-  servername: gm2.cdnbeelinebp.space
+    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
+    short-id: c5265be9bcd5c30c
+  servername: gateway.icloud.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇶 IQ 01 - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇶 IQ 01 - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
