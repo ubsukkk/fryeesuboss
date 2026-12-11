@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.16.0.1",
+      "server": "104.18.0.181",
       "server_port": 2052,
       "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "transport": {
@@ -20,7 +20,7 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 02 - xiaohe",
-      "server": "104.16.0.1",
+      "server": "104.18.0.181",
       "server_port": 2052,
       "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "transport": {
@@ -34,41 +34,49 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 03 - xiaohe",
-      "server": "104.16.0.1",
-      "server_port": 2052,
-      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
+      "server": "104.19.12.94",
+      "server_port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp3.yohototo.top",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
       "transport": {
         "type": "ws",
-        "path": "/rain1226",
+        "path": "/tyxyws",
         "headers": {
-          "Host": "eu02.123450908.xyz"
+          "Host": "jp3.yohototo.top"
         }
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🌐 其他地区 (Other) 04 - xiaohe",
-      "server": "188.114.99.137",
-      "server_port": 8443,
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-      "security": "auto",
+      "server": "104.19.12.94",
+      "server_port": 443,
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
-        "server_name": "v2ray1.dozapp.xyz",
+        "server_name": "jp3.yohototo.top",
         "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/lMnsZUN4/",
+        "path": "tyxyws",
         "headers": {
-          "Host": "v2ray1.dozapp.xyz"
+          "Host": "jp3.yohototo.top"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 05 - xiaohe",
-      "server": "172.64.150.43",
+      "server": "104.17.0.1",
       "server_port": 2052,
       "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "transport": {
@@ -82,7 +90,7 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 06 - xiaohe",
-      "server": "104.18.0.181",
+      "server": "104.17.0.1",
       "server_port": 2052,
       "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "transport": {
@@ -96,14 +104,26 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 07 - xiaohe",
-      "server": "104.18.0.181",
-      "server_port": 2052,
-      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
+      "server": "172.67.198.99",
+      "server_port": 443,
+      "uuid": "83fa2b85-20ae-4905-ae8d-1f5487918612",
+      "tls": {
+        "enabled": true,
+        "server_name": "crazy.nursatkurylys.kz",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
       "transport": {
         "type": "ws",
-        "path": "/rain1226",
+        "path": "/api/v4/f9853951e81cad0a",
         "headers": {
-          "Host": "eu02.123450908.xyz"
+          "Host": "crazy.nursatkurylys.kz"
         }
       }
     },

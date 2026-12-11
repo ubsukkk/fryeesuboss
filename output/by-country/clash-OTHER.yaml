@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.16.0.1
+  server: 104.18.0.181
   port: 2052
   udp: true
   type: vless
@@ -16,7 +16,7 @@ proxies:
     headers:
       Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 02 - xiaohe
-  server: 104.16.0.1
+  server: 104.18.0.181
   port: 2052
   udp: true
   type: vless
@@ -27,34 +27,36 @@ proxies:
     headers:
       Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 03 - xiaohe
-  server: 104.16.0.1
-  port: 2052
+  server: 104.19.12.94
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: safari
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /tyxyws
     headers:
-      Host: eu02.123450908.xyz
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 04 - xiaohe
-  server: 188.114.99.137
-  port: 8443
+  server: 104.19.12.94
+  port: 443
   udp: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
-  servername: v2ray1.dozapp.xyz
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: tyxyws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - xiaohe
-  server: 172.64.150.43
+  server: 104.17.0.1
   port: 2052
   udp: true
   type: vless
@@ -65,7 +67,7 @@ proxies:
     headers:
       Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 06 - xiaohe
-  server: 104.18.0.181
+  server: 104.17.0.1
   port: 2052
   udp: true
   type: vless
@@ -76,16 +78,20 @@ proxies:
     headers:
       Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 07 - xiaohe
-  server: 104.18.0.181
-  port: 2052
+  server: 172.67.198.99
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
+  tls: true
+  servername: crazy.nursatkurylys.kz
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /api/v4/f9853951e81cad0a
     headers:
-      Host: eu02.123450908.xyz
+      Host: crazy.nursatkurylys.kz
 proxy-groups:
 - name: PROXIES
   type: select

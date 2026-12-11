@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 195.133.93.179
+  server: 195.133.93.227
   port: 9543
   udp: true
   type: vless
@@ -18,7 +18,7 @@ proxies:
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
 - name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 195.133.93.227
+  server: 195.133.93.179
   port: 9543
   udp: true
   type: vless
