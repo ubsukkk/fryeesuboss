@@ -12,7 +12,11 @@
       "tls": {
         "enabled": true,
         "server_name": "heron-glade.cdn.cachefleet.com",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
       },
       "transport": {
         "type": "grpc",

@@ -13,6 +13,7 @@ proxies:
   tls: true
   servername: heron-glade.cdn.cachefleet.com
   skip-cert-verify: false
+  client-fingerprint: qq
   network: grpc
   grpc-opts:
     grpc-service-name: lqf494l6wg00q71y
